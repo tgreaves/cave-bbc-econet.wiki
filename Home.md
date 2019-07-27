@@ -46,20 +46,25 @@ Objects:
 
 CCMs:
 
+|Name          |Room       |2nd param|3rd param|
+|--------------|-----------|---------|---------|
+|Dragon        |38         |16       |3        |
+|Troll         |23         |87       |N/A      |
+|Rat           |5          |48       |N/A      |
+|Bat           |11         |67       |N/A      |
+|Bug   27-22   |39         |22       |         |
+|Author14-43-02|20         |67       |2        |
+|Spider 43-31  |67         |49       |         |
+|Coward 2e-26  |46         |38       |         |
+|Killer 14-70  |20         |112      |         |
+|Viper 1a-2a   |26         |42       |         |
+|Cobra 1a-2a   |26         |42       |         |
+|Python 1a-2a  |26         |42       |         |
+|Adder 1a-2a   |26         |42       |         |
+
+
 ```
-Dragon
-Troll
-Rat
-Bat
-Bug
-Author
-Spider
-Coward
-Killer
-Viper
-Cobra
-Python
-Adder
+
 Worm
 Drunk
 Rat
