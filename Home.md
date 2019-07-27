@@ -1,6 +1,6 @@
 Welcome to the cave-bbc-econet wiki!
 
-=DATA=
+#DATA
 
 Objects:
 
@@ -14,7 +14,7 @@ Knife
 Flamethrower
 Ruby
 
-=OBJINIT=
+#OBJINIT
 
 ```
 tmg@DESKTOP-3UQUE5D:~/src/cave-bbc-econet$ od -i bbc/OBJINIT
