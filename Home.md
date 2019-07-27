@@ -4,16 +4,41 @@ Welcome to the cave-bbc-econet wiki!
 
 Objects:
 
+|Name          |Room       |
+|--------------|-----------|
+|Vodka         |2          |
+|Stick         |5          |
+|Poison        |5          |
+|Dagger        |30         |
+|Bow           |11         |
+|Arrow         |15         |
+|Medicine      |25         |
+|Knife         |20         |
+|Flamethrower  |20         |
+|Ruby          |37         |
+
+CCMs:
+
 ```
-Vodka
-Stick
-Poison
-Dagger
-Arrow
-Medicine
-Knife
-Flamethrower
-Ruby
+Dragon
+Troll
+Rat
+Bat
+Bug
+Author
+Spider
+Coward
+Killer
+Viper
+Cobra
+Python
+Adder
+Worm
+Drunk
+Rat
+Rat
+Bat
+
 ```
 
 # OBJINIT
