@@ -4,7 +4,8 @@ Welcome to the cave-bbc-econet wiki!
 
 Objects:
 
-```Vodka
+```
+Vodka
 Stick
 Poison
 Dagger
