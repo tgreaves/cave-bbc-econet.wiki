@@ -2,6 +2,33 @@ Welcome to the cave-bbc-econet wiki!
 
 # DATA
 
+Phrases:
+
+H$:
+* I am sorry, but I cannot go in that direction.
+* NO WAY.
+* I cannot see how I can go that way.
+
+G$:
+* I am hit.
+* I am struck.
+* I am thumped.
+
+C$:
+* vanished
+* dematerialise
+* disappear
+
+F$:
+* appear
+* materialise
+* appear
+
+E$:
+* I don't understand
+* Eh?
+* Could you re-phrase that?
+
 Objects:
 
 |Name          |Room       |
