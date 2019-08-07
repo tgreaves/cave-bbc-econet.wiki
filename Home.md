@@ -101,3 +101,25 @@ tmg@UK-HAV-MOB-3038:~/src/cave-bbc-econet/bbc$ xxd -g 1 OBJINIT
 000000e0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  ................
 000000f0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00     ...............
 ```
+
+# CCM decisions
+
+This is called regularly:
+
+```
+1740DEFPROCx:FORT=&A2CTOZSTEP4:IF?T<>BNEXT:ENDPROC
+1750IF!T<256AND!T>=0NEXT:ENDPROC
+1760J$=B$((T-&A00)/4):L$=A$((T-&A00)/4):Q=RND(VALMID$(J$,2,3)):IFQ<=?&A00ANDQ>=1PROCO
+1770Q=RND(VALMID$(J$,5,3)):IFLEFT$(J$,1)="A"ANDQ<=?&A00ANDQ>=1PROCO
+1780Q=RND(100*VALMID$(J$,8,3)):IFQ<=?&A00ANDQ>=1PROCM(T,B,RND(i))
+1790Q=RND(10*VALMID$(J$,8,3)):IFQ<=?&A00ANDQ>=1PROCI(T,B,"")
+```
+
+1. Attack rate unprovoked. Chance based on 2-4.  Can be 0 (i.e. Dragon, Author)
+2. Attack rate provoked. Chance based on 5-7.  
+3. Respawn (suddenly appears).  Chance based on 8-10
+4. Mob wanders off.  Chance based on 8-10.
+
+For an attack:
+1. TYPE of attack:  14-15
+2. DAMAGE of attack: 16-18  +  RND (16-18)/2.
